@@ -1,0 +1,289 @@
+[
+  {
+    "case_id": "EVAL-01",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_01\nJOB_STATUS: FAILED\nERROR_CODE: DB_CONN_1001\nERROR: Database connection timeout while opening target session",
+    "expected_category": "database_connection",
+    "expected_runbook_id": "RB-DB-001"
+  },
+  {
+    "case_id": "EVAL-02",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_02\nJOB_STATUS: FAILED\nERROR_CODE: SRC_FILE_2001\nERROR: Input file not found in the landing folder",
+    "expected_category": "missing_source_file",
+    "expected_runbook_id": "RB-FILE-001"
+  },
+  {
+    "case_id": "EVAL-03",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_03\nJOB_STATUS: FAILED\nERROR_CODE: SCHEMA_3001\nERROR: Column AMOUNT datatype mismatch, expected decimal",
+    "expected_category": "schema_mismatch",
+    "expected_runbook_id": "RB-SCHEMA-001"
+  },
+  {
+    "case_id": "EVAL-04",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_04\nJOB_STATUS: FAILED\nERROR_CODE: PERM_4001\nERROR: Access denied for the service account",
+    "expected_category": "permission_failure",
+    "expected_runbook_id": "RB-PERM-001"
+  },
+  {
+    "case_id": "EVAL-05",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_05\nJOB_STATUS: FAILED\nERROR_CODE: PARTIAL_5001\nERROR: Pipeline terminated after loading 4100 of 9000 expected records",
+    "expected_category": "partial_data_load",
+    "expected_runbook_id": "RB-LOAD-001"
+  },
+  {
+    "case_id": "EVAL-06",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_06\nJOB_STATUS: FAILED\nERROR_CODE: DUP_6001\nERROR: Unique constraint violated on ORDER_ID",
+    "expected_category": "duplicate_records",
+    "expected_runbook_id": "RB-DUP-001"
+  },
+  {
+    "case_id": "EVAL-07",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_07\nJOB_STATUS: FAILED\nERROR_CODE: DISK_7001\nERROR: No space left on device in staging area",
+    "expected_category": "disk_space",
+    "expected_runbook_id": "RB-DISK-001"
+  },
+  {
+    "case_id": "EVAL-08",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_08\nJOB_STATUS: FAILED\nERROR_CODE: DEP_8001\nERROR: Upstream job CUSTOMER_DAILY_LOAD has not completed",
+    "expected_category": "upstream_dependency",
+    "expected_runbook_id": "RB-DEP-001"
+  },
+  {
+    "case_id": "EVAL-09",
+    "group": "coded",
+    "raw_log": "JOB_NAME: EVAL_JOB_09\nJOB_STATUS: FAILED\nERROR_CODE: DQ_9001\nERROR: Validation failed: NULL value in NOT NULL column",
+    "expected_category": "data_quality",
+    "expected_runbook_id": "RB-DQ-001"
+  },
+  {
+    "case_id": "EVAL-10",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 01:05:12 ERROR Connection refused: dw-host-02:5432\n2026-12-02 01:05:13 FATAL Load aborted",
+    "expected_category": "database_connection",
+    "expected_runbook_id": "RB-DB-001"
+  },
+  {
+    "case_id": "EVAL-11",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 01:40:01 ERROR java.sql.SQLException: Unable to connect to jdbc:oracle:thin:@dwh01\n2026-12-02 01:40:01 ERROR Connect timeout after 30s",
+    "expected_category": "database_connection",
+    "expected_runbook_id": "RB-DB-001"
+  },
+  {
+    "case_id": "EVAL-12",
+    "group": "no_code_clear",
+    "raw_log": "Traceback (most recent call last):\nFileNotFoundError: [Errno 2] No such file or directory: '/data/in/orders_20261201.csv'",
+    "expected_category": "missing_source_file",
+    "expected_runbook_id": "RB-FILE-001"
+  },
+  {
+    "case_id": "EVAL-13",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 02:00:03 ERROR Input file not found: /landing/stock/stock_levels.csv\n2026-12-02 02:00:03 FATAL Job aborted",
+    "expected_category": "missing_source_file",
+    "expected_runbook_id": "RB-FILE-001"
+  },
+  {
+    "case_id": "EVAL-14",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 03:11:20 ERROR Schema mismatch detected: target has 12 columns, source has 13\n2026-12-02 03:11:20 FATAL Load stopped",
+    "expected_category": "schema_mismatch",
+    "expected_runbook_id": "RB-SCHEMA-001"
+  },
+  {
+    "case_id": "EVAL-15",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 03:30:44 ERROR Type mismatch on column QUANTITY: cannot load 'N/A' into INTEGER",
+    "expected_category": "schema_mismatch",
+    "expected_runbook_id": "RB-SCHEMA-001"
+  },
+  {
+    "case_id": "EVAL-16",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 04:02:09 ERROR Access denied for user 'etl_svc'@'10.0.4.7' to database 'finance'",
+    "expected_category": "permission_failure",
+    "expected_runbook_id": "RB-PERM-001"
+  },
+  {
+    "case_id": "EVAL-17",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 04:20:31 ERROR ORA-01031: insufficient privileges\n2026-12-02 04:20:31 FATAL Job aborted",
+    "expected_category": "permission_failure",
+    "expected_runbook_id": "RB-PERM-001"
+  },
+  {
+    "case_id": "EVAL-18",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 05:10:00 WARN Row count mismatch: source=8000 target=6500\n2026-12-02 05:10:01 ERROR Load finished with incomplete records",
+    "expected_category": "partial_data_load",
+    "expected_runbook_id": "RB-LOAD-001"
+  },
+  {
+    "case_id": "EVAL-19",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 05:25:42 ERROR Pipeline terminated after loading 3100 of 5000 expected records",
+    "expected_category": "partial_data_load",
+    "expected_runbook_id": "RB-LOAD-001"
+  },
+  {
+    "case_id": "EVAL-20",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 06:01:17 ERROR ORA-00001: unique constraint (SALES.PK_ORDERS) violated\n2026-12-02 06:01:17 FATAL Job aborted",
+    "expected_category": "duplicate_records",
+    "expected_runbook_id": "RB-DUP-001"
+  },
+  {
+    "case_id": "EVAL-21",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 06:15:55 ERROR Duplicate key value violates unique constraint \"customer_pkey\"",
+    "expected_category": "duplicate_records",
+    "expected_runbook_id": "RB-DUP-001"
+  },
+  {
+    "case_id": "EVAL-22",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 07:00:12 ERROR OSError: [Errno 28] No space left on device: '/staging/tmp_0042.parquet'",
+    "expected_category": "disk_space",
+    "expected_runbook_id": "RB-DISK-001"
+  },
+  {
+    "case_id": "EVAL-23",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 07:20:36 ERROR ORA-01653: unable to extend table STG.ORDERS by 8192 in tablespace STG_DATA",
+    "expected_category": "disk_space",
+    "expected_runbook_id": "RB-DISK-001"
+  },
+  {
+    "case_id": "EVAL-24",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 08:00:01 ERROR Predecessor job CUSTOMER_LOAD still running; dependency wait exceeded 60 minutes",
+    "expected_category": "upstream_dependency",
+    "expected_runbook_id": "RB-DEP-001"
+  },
+  {
+    "case_id": "EVAL-25",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 08:15:09 ERROR Upstream job INVENTORY_LOAD not finished, aborting dependent job",
+    "expected_category": "upstream_dependency",
+    "expected_runbook_id": "RB-DEP-001"
+  },
+  {
+    "case_id": "EVAL-26",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 09:03:27 ERROR Validation failed for 312 rows: AMOUNT out of range",
+    "expected_category": "data_quality",
+    "expected_runbook_id": "RB-DQ-001"
+  },
+  {
+    "case_id": "EVAL-27",
+    "group": "no_code_clear",
+    "raw_log": "2026-12-02 09:30:50 ERROR ORA-01400: cannot insert NULL into (\"HR\".\"EMP\".\"HIRE_DATE\")",
+    "expected_category": "data_quality",
+    "expected_runbook_id": "RB-DQ-001"
+  },
+  {
+    "case_id": "EVAL-28",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 10:01:05 ERROR The warehouse host did not answer within 30 seconds on port 5439\n2026-12-02 10:01:06 FATAL Job aborted",
+    "expected_category": "database_connection",
+    "expected_runbook_id": "RB-DB-001"
+  },
+  {
+    "case_id": "EVAL-29",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 10:10:00 ERROR The nightly extract from the logistics partner was not delivered, so the job had nothing to read",
+    "expected_category": "missing_source_file",
+    "expected_runbook_id": "RB-FILE-001"
+  },
+  {
+    "case_id": "EVAL-30",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 10:20:14 ERROR SHIP_DATE arrived as text while the target expects a date, and a new field RISK_SCORE appeared in the feed",
+    "expected_category": "schema_mismatch",
+    "expected_runbook_id": "RB-SCHEMA-001"
+  },
+  {
+    "case_id": "EVAL-31",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 10:30:41 ERROR The service account is not allowed to write into the REPORTING schema",
+    "expected_category": "permission_failure",
+    "expected_runbook_id": "RB-PERM-001"
+  },
+  {
+    "case_id": "EVAL-32",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 10:41:09 ERROR Only 6 of the 10 batches finished before the job stopped; the remaining rows never reached the target table",
+    "expected_category": "partial_data_load",
+    "expected_runbook_id": "RB-LOAD-001"
+  },
+  {
+    "case_id": "EVAL-33",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 10:50:33 ERROR The same invoice numbers were inserted twice and the target refused the second copy",
+    "expected_category": "duplicate_records",
+    "expected_runbook_id": "RB-DUP-001"
+  },
+  {
+    "case_id": "EVAL-34",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 11:00:02 ERROR Writes to the staging volume began failing after it reached 100% utilisation",
+    "expected_category": "disk_space",
+    "expected_runbook_id": "RB-DISK-001"
+  },
+  {
+    "case_id": "EVAL-35",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 11:10:48 ERROR The job started on schedule but the sales feed it needs was still being produced, so it gave up after 45 minutes",
+    "expected_category": "upstream_dependency",
+    "expected_runbook_id": "RB-DEP-001"
+  },
+  {
+    "case_id": "EVAL-36",
+    "group": "no_code_hard",
+    "raw_log": "2026-12-02 11:20:19 ERROR Many rows were refused because the email column held free text and the age column held negative numbers",
+    "expected_category": "data_quality",
+    "expected_runbook_id": "RB-DQ-001"
+  },
+  {
+    "case_id": "EVAL-37",
+    "group": "out_of_scope",
+    "raw_log": "2026-12-02 12:00:11 ERROR java.lang.OutOfMemoryError: Java heap space in transform step 4\n2026-12-02 12:00:12 FATAL Job aborted",
+    "expected_category": "unknown",
+    "expected_runbook_id": null
+  },
+  {
+    "case_id": "EVAL-38",
+    "group": "out_of_scope",
+    "raw_log": "2026-12-02 12:10:00 ERROR Cron expression '0 99 * * *' is invalid, job was not scheduled",
+    "expected_category": "unknown",
+    "expected_runbook_id": null
+  },
+  {
+    "case_id": "EVAL-39",
+    "group": "out_of_scope",
+    "raw_log": "2026-12-02 12:20:30 INFO Job completed successfully, 10000 records processed",
+    "expected_category": "unknown",
+    "expected_runbook_id": null
+  },
+  {
+    "case_id": "EVAL-40",
+    "group": "out_of_scope",
+    "raw_log": "2026-12-02 12:30:45 FATAL Unhandled NullPointerException in custom_transform.py line 88",
+    "expected_category": "unknown",
+    "expected_runbook_id": null
+  },
+  {
+    "case_id": "EVAL-41",
+    "group": "out_of_scope",
+    "raw_log": "2026-12-02 12:40:00 INFO Job cancelled by operator jdoe",
+    "expected_category": "unknown",
+    "expected_runbook_id": null
+  }
+]

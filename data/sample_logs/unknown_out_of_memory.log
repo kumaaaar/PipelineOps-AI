@@ -1,0 +1,3 @@
+2026-12-01 05:30:11 INFO  Job CLAIMS_TRANSFORM_NIGHTLY started
+2026-12-01 05:44:52 ERROR java.lang.OutOfMemoryError: Java heap space in transform step 4
+2026-12-01 05:44:53 FATAL Job CLAIMS_TRANSFORM_NIGHTLY aborted

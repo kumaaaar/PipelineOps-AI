@@ -1,0 +1,3 @@
+2026-12-01 03:10:00 INFO  Job PRICE_FEED_INGESTION started
+2026-12-01 03:10:02 ERROR The nightly feed from the vendor did not arrive before the 03:00 cutoff
+2026-12-01 03:10:02 FATAL Job PRICE_FEED_INGESTION aborted: nothing to process

@@ -1,0 +1,6 @@
+JOB_NAME: ORDER_FILE_INGESTION
+JOB_STATUS: FAILED
+ERROR_CODE: SRC_FILE_2001
+ERROR: Input file orders_2026.csv not found in configured source directory
+SOURCE_DIRECTORY: /synthetic/inbound/orders
+EXECUTION_TIME: 03:10 AM

@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local secrets/config
+.env
+
+evaluation/latest_results.json
+
+# Local databases and vector store
+*.sqlite3
+*.db
+chroma_db/
+data/chroma_db/
+data/*.sqlite3
+
+# Logs and OS/editor files
+*.log
+!data/sample_logs/*.log
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,6 @@
+JOB_NAME: EMPLOYEE_DATA_SYNC
+JOB_STATUS: FAILED
+ERROR_CODE: PERM_4001
+ERROR: Access denied while reading the employee source directory
+SOURCE_DIRECTORY: /synthetic/source/employees
+EXECUTION_TIME: 04:30 AM

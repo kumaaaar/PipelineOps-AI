@@ -1,0 +1,68 @@
+[
+  {
+    "job_name": "CUSTOMER_DAILY_LOAD",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T02:15:00+05:30",
+    "note": "Synthetic fixture: connection timeout"
+  },
+  {
+    "job_name": "ORDER_FILE_INGESTION",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T03:10:00+05:30",
+    "note": "Synthetic fixture: expected file not found"
+  },
+  {
+    "job_name": "PRODUCT_MASTER_LOAD",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T04:00:00+05:30",
+    "note": "Synthetic fixture: datatype mismatch"
+  },
+  {
+    "job_name": "EMPLOYEE_DATA_SYNC",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T04:30:00+05:30",
+    "note": "Synthetic fixture: permission denied"
+  },
+  {
+    "job_name": "SALES_DAILY_LOAD",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T05:00:00+05:30",
+    "note": "Synthetic fixture: partial data load"
+  },
+  {
+    "job_name": "ACCOUNT_SYNC_DAILY",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T03:40:00+05:30",
+    "note": "Synthetic fixture: duplicate rows rejected"
+  },
+  {
+    "job_name": "ARCHIVE_EXPORT_NIGHTLY",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T01:20:00+05:30",
+    "note": "Synthetic fixture: disk full"
+  },
+  {
+    "job_name": "REVENUE_ROLLUP_DAILY",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T06:00:00+05:30",
+    "note": "Synthetic fixture: upstream job not completed"
+  },
+  {
+    "job_name": "ORDER_DETAILS_LOAD",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T04:15:00+05:30",
+    "note": "Synthetic fixture: validation failed"
+  },
+  {
+    "job_name": "PRICE_FEED_INGESTION",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T03:10:00+05:30",
+    "note": "Synthetic fixture: feed not delivered"
+  },
+  {
+    "job_name": "CLAIMS_TRANSFORM_NIGHTLY",
+    "status": "FAILED",
+    "last_execution": "2026-12-01T05:44:00+05:30",
+    "note": "Synthetic fixture: job aborted"
+  }
+]
